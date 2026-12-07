@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+<rect width="800" height="360" fill="#0f172a"/>
+<circle cx="650" cy="80" r="150" fill="#777bb4" opacity=".22"/>
+<circle cx="90" cy="320" r="180" fill="#777bb4" opacity=".18"/>
+<rect x="60" y="65" width="680" height="230" rx="24" fill="#777bb4"/>
+<text x="400" y="175" text-anchor="middle" font-family="Arial,sans-serif" font-size="64" font-weight="700" fill="white">PHP</text>
+<text x="400" y="235" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" letter-spacing="8" fill="white">CODE</text>
+</svg>
